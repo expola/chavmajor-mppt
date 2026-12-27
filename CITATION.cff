@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "ChavMajor — Majority-Voting MPPT for Photovoltaic Systems"
+type: software
+authors:
+  - family-names: "Gomes"
+    given-names: "Luiz"
+version: "0.1.0"
+license: MIT
+keywords:
+  - MPPT
+  - photovoltaic
+  - Boost converter
+  - fuzzy logic
+  - Perturb and Observe
+  - Incremental Conductance
+identifiers:
+  - type: doi
+    value: "10.54021/seesv6n2-022"
+    description: "Related journal article"
